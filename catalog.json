@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "name": "Capcut Pro",
+    "price": "PKR 940",
+    "description": "Lifetime Access"
+  },
+  {
+    "id": "2",
+    "name": "ChatGPT Plus",
+    "price": "PKR 1,200",
+    "description": "Monthly Subscription"
+  }
+]
